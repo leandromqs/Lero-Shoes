@@ -1,0 +1,253 @@
+* {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+  font-size: 16px;
+  font-family: Roboto, sans-serif;
+}
+
+body {
+  background-color: #f4f4f4;
+}
+
+.container {
+  max-width: 1024px;
+  width: 100%;
+  margin: 0 auto;
+}
+
+header {
+  padding: 32px 0;
+  background-color: rgb(50, 136, 226);
+  margin-bottom: 40px;
+}
+
+header h1 {
+  font-size: 2rem;
+  color: aliceblue;
+  font-style: italic;
+}
+
+header div {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+header li {
+  display: inline;
+}
+
+header li a {
+  text-decoration: none;
+  color: aliceblue;
+  margin-right: 16px;
+}
+
+header li:hover a {
+  color: rgb(0, 238, 255);
+}
+
+.sobre {
+  display: flex;
+  margin-bottom: 24px;
+}
+
+.cont-sobre {
+  padding-left: 40px;
+}
+
+.sobre img {
+  width: 400px;
+  border-radius: 4px;
+}
+
+.divisoria {
+  max-width: 100%;
+  height: 2px;
+  background-color: rgb(50, 136, 226);
+  margin: 16px 0;
+  margin-bottom: 32px;
+}
+
+.sobre p {
+  font-size: 0.8rem;
+}
+
+h2 {
+  font-size: 1.4rem;
+  color: rgb(50, 136, 226);
+  font-style: italic;
+}
+
+.div-produtos {
+  display: grid;
+  grid-template-columns: repeat(4, 24.25%);
+  column-gap: 1%;
+  row-gap: 5%;
+}
+
+.produto img {
+  max-width: 100%;
+  width: 250px;
+  margin-bottom: 24px;
+  border-radius: 4px;
+}
+
+.produto h3 {
+  font-size: 1.2rem;
+  margin: 16px 0;
+}
+
+.produto p {
+  font-size: 0.9rem;
+  margin-bottom: 16px;
+}
+
+.produto button {
+  width: 100%;
+  padding: 16px;
+  background-color: rgb(50, 136, 226);
+  border: none;
+  color: aliceblue;
+  font-weight: 600;
+  border-radius: 4px;
+}
+
+.produto button:hover {
+  background-color: rgb(83, 165, 253);
+}
+
+footer {
+  padding: 32px 0;
+  background-color: rgb(50, 136, 226);
+  margin-top: 40px;
+  color: aliceblue;
+}
+
+footer p {
+  display: flex;
+  justify-content: center;
+}
+
+@media screen and (max-width: 640px) {
+  .container {
+    max-width: 90%;
+  }
+
+  header li {
+    display: block;
+  }
+
+  header li a {
+    text-decoration: none;
+    color: aliceblue;
+    margin-right: 0px;
+  }
+
+  .sobre {
+    display: block;
+    margin-bottom: 40px;
+  }
+
+  .sobre img {
+    max-width: 100%;
+    border-radius: 4px;
+    margin-bottom: 24px;
+  }
+
+  .cont-sobre {
+    padding-left: 0px;
+  }
+
+  .sobre p {
+    font-size: 0.9rem;
+  }
+
+  .div-produtos {
+    display: block;
+    margin-bottom: 40px;
+  }
+
+  .produto img {
+    max-width: 100%;
+    width: 100%;
+    margin-bottom: 24px;
+    border-radius: 4px;
+  }
+
+  .produto {
+    margin-bottom: 40px;
+  }
+}
+
+@media screen and (min-width: 641px) and (max-width: 1023px) {
+  .container {
+    max-width: 90%;
+  }
+
+  .sobre {
+    display: block;
+    margin-bottom: 40px;
+  }
+
+  .sobre img {
+    max-width: 100%;
+    width: 100%;
+    border-radius: 4px;
+    margin-bottom: 24px;
+  }
+
+  .cont-sobre {
+    padding-left: 0px;
+  }
+
+  .sobre p {
+    font-size: 0.9rem;
+  }
+
+  .div-produtos {
+    display: grid;
+    grid-template-columns: repeat(2, 49%);
+    column-gap: 1%;
+    row-gap: 6%;
+  }
+
+  .produto img {
+    max-width: 100%;
+    width: 100%;
+    margin-bottom: 24px;
+    border-radius: 4px;
+  }
+
+  footer {
+    margin-top: 120px;
+  }
+}
+
+@media screen and (min-width: 641px) and (max-width: 1023px) and (orientation: landscape) {
+  .container {
+    max-width: 90%;
+  }
+
+  .sobre {
+    display: flex;
+    margin-bottom: 24px;
+  }
+
+  .cont-sobre {
+    padding-left: 40px;
+  }
+
+  .sobre img {
+    width: 400px;
+    border-radius: 4px;
+  }
+
+  .div-produtos {
+    display: grid;
+    grid-template-columns: repeat(4, 24.25%);
+    column-gap: 1%;
+    row-gap: 5%;
+  }
+}
